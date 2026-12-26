@@ -19,7 +19,7 @@ I build business software: approval workflows, role-based access, dashboards and
 **[Rulesight](https://github.com/TechieGhaida/rulesight)** · [Live demo](https://techieghaida.github.io/rulesight/)<br>
 An approval policy testing tool for ERP. It checks a policy change before release, finds the requests nobody could approve and shows why. Built with React, TypeScript and Three.js, in English and Arabic.
 
-**Tharaa** · [Published paper](https://doi.org/10.5120/ijca4f5f7241e5ed)<br>
+**[Tharaa](https://tharaaapp.netlify.app/)** · [Published paper](https://doi.org/10.5120/ijca4f5f7241e5ed)<br>
 A personal finance app with receipt scanning and spending forecasts that run on the phone. I led the team of six and co-authored the paper. Built with Flutter, Firebase and Python.
 
 More projects are on my [portfolio](https://devghaida.netlify.app).
